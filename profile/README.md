@@ -12,7 +12,7 @@
 
 ## About RJ Nexus
 
-RJ Nexus is the home of **RJ CMS** and its growing ecosystem. This organization hosts the CMS core and publishes the plugins and themes that extend it.
+RJ Nexus is the home of **RJ Nexus** and its growing ecosystem. This organization hosts the CMS core and publishes the plugins and themes that extend it.
 
 RJ CMS is a modern, self-hosted content management system built on **Laravel 12**. It is modular by design: plugins and themes are fully isolated from the core, so they can be installed, updated, and removed without touching it. You run it on your own server and keep full ownership of your data.
 
